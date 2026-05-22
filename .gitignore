@@ -4,3 +4,11 @@ dist
 *.local
 .env
 .env.*
+
+# Secrets (never commit)
+*.pem
+*.key
+.credentials/
+secrets/
+!.env.example
+
