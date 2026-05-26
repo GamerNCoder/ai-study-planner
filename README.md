@@ -2,6 +2,12 @@
 
 College-admission–friendly project: **scheduling + study science**, not just a chat wrapper.
 
+## Status (May 2026)
+
+- **MVP**: working planner + explainable “coach” heuristics.
+- **PWA-ready**: deploy over HTTPS for “Add to Home Screen”.
+- **Mobile path**: see `MOBILE.md` (Expo plan, reuse `src/lib/planner.ts`).
+
 ## What it does
 
 - Add tasks (subject, minutes, due weekday).
