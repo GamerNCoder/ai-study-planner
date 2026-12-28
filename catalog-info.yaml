@@ -14,6 +14,7 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: ai-study-planner
+  title: AI Study Planner
   description: AI Study Planner — scheduling + study science (Vite/React)
   annotations:
     github.com/project-slug: GamerNCoder/ai-study-planner
